@@ -18,3 +18,11 @@ Modern mainline Linux on the Exynos 4412 tablet — postmarketOS and Arch Linux 
 - **[p4note-cpufreq](https://github.com/Robtisqm/p4note-cpufreq)** — CPU/GPU tuning and DTB experiments
 
 
+---
+## About me
+- i`m junior developer on C, im can work with python javascript and bash-scripting
+## My devices
+- Redmi Note 9S & 9pro (<code>Miatoll</code>)
+- Smasnung galaxy Note 10.1 3G (<code>p4note</code>)
+- Smasnung galaxy Tab 2 10.1 3G (<code>espresso10</code>)
+- Acer Nitro 5 (<code>an-517-55WA</code>)
