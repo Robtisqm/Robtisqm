@@ -17,8 +17,6 @@ Modern mainline Linux on the Exynos 4412 tablet — postmarketOS and Arch Linux 
 - **[p4note-control](https://github.com/Robtisqm/p4note-control)** — GTK3/CLI status panel for postmarketOS
 - **[p4note-cpufreq](https://github.com/Robtisqm/p4note-cpufreq)** — CPU/GPU tuning and DTB experiments
 
-**TODO:** suspend · camera (FIMC-IS) · S-Pen
-
 ## Other
 
 [x-minecraft-launcher](https://github.com/Robtisqm/x-minecraft-launcher) · [YandexMusicBetaMod](https://github.com/Robtisqm/YandexMusicBetaMod)
