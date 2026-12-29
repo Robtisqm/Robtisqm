@@ -27,4 +27,4 @@ Modern mainline Linux on the Exynos 4412 tablet — postmarketOS and Arch Linux 
 - Redmi Note 9S & 9pro (<code>Miatoll</code>)
 - Smasnung galaxy Note 10.1 3G (<code>p4note</code>)
 - Smasnung galaxy Tab 2 10.1 3G (<code>espresso10</code>)
-- Acer Nitro 5 (<code>an-517-55WA</code>)
+- Acer Nitro 5 (<code>an-517-55WA</code>) specs: Intel I5-12500H & Nvidia RTX3050_laptop with 4gb VRAM; 32gb ddr4
