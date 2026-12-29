@@ -21,6 +21,8 @@ Modern mainline Linux on the Exynos 4412 tablet — postmarketOS and Arch Linux 
 ---
 ## About me
 - i`m junior developer on C, im can work with python javascript and bash-scripting
+- i think we`re just pawns in this world and moon is a cheese
+  
 ## My devices
 - Redmi Note 9S & 9pro (<code>Miatoll</code>)
 - Smasnung galaxy Note 10.1 3G (<code>p4note</code>)
