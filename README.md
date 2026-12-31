@@ -13,7 +13,7 @@ Modern mainline Linux on the Exynos 4412 tablet — postmarketOS and Arch Linux 
 
 - **[exynos4](https://github.com/Robtisqm/exynos4)** — Linux 7.3.8 fork with p4note patches (`exynos4/7.3.8`, `exynos4/7.1.1`)
 - **[p4note-kernel](https://github.com/Robtisqm/p4note-kernel)** — kernel recipes, patches, config and install scripts
-- **[bootD](https://github.com/Robtisqm/bootD)** — GRUB-style kexec boot menu
+- **[bootD](https://github.com/Robtisqm/bootD)** — GRUB-style kexec boot menu (hyinya neiroslopnaya)
 - **[p4note-cpufreq](https://github.com/Robtisqm/p4note-cpufreq)** — CPU/GPU tuning and DTB experiments
 
 
