@@ -9,7 +9,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/robtisqm/robtisqm/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/robtisqm/robtisqm/output/github-snake.svg" alt="Contribution graph eaten by a snake by SPHIZHENO U GENIYA <3" width="100%" />
+  <img src="https://raw.githubusercontent.com/robtisqm/robtisqm/output/github-snake.svg" alt=":)" width="100%" />
 </picture>
 
 ## p4note
