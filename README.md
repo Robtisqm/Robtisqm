@@ -7,6 +7,11 @@
   and other Exynos 4 devices &lt;3
 </h3>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/robtisqm/robtisqm/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/robtisqm/robtisqm/output/github-snake.svg" alt="Contribution graph eaten by a snake by SPHIZHENO U GENIYA <3" width="100%" />
+</picture>
+
 ## p4note
 
 Modern mainline Linux on the Exynos 4412 tablet — postmarketOS and Arch Linux ARM.
